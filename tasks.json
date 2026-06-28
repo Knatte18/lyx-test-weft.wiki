@@ -1,0 +1,12 @@
+[
+  {
+    "id": 0,
+    "slug": "T1",
+    "title": "Test task from S3",
+    "depends_on": [],
+    "isolated": false,
+    "deferred": false,
+    "brief": "",
+    "body": ""
+  }
+]

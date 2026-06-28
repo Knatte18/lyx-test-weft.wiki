@@ -1,0 +1,1 @@
+- Test task from S3 [A]
