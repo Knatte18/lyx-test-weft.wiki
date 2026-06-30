@@ -8,16 +8,5 @@
     "deferred": false,
     "brief": "",
     "body": ""
-  },
-  {
-    "id": 1,
-    "slug": "s3-demo",
-    "title": "S3 demo task",
-    "depends_on": [],
-    "isolated": false,
-    "deferred": false,
-    "brief": "sandbox CRUD exercise",
-    "body": "",
-    "status": "active"
   }
 ]
