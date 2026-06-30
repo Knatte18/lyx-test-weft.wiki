@@ -17,6 +17,7 @@
     "isolated": false,
     "deferred": false,
     "brief": "sandbox CRUD exercise",
-    "body": ""
+    "body": "",
+    "status": "active"
   }
 ]
