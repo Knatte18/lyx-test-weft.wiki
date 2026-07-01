@@ -17,6 +17,7 @@
     "isolated": false,
     "deferred": false,
     "brief": "created during sandbox session",
-    "body": ""
+    "body": "",
+    "status": "active"
   }
 ]
