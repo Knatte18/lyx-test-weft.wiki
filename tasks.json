@@ -8,16 +8,5 @@
     "deferred": false,
     "brief": "",
     "body": ""
-  },
-  {
-    "id": 1,
-    "slug": "s3-test-2",
-    "title": "Sandbox S3 test task",
-    "depends_on": [],
-    "isolated": false,
-    "deferred": false,
-    "brief": "created during sandbox session",
-    "body": "",
-    "status": "active"
   }
 ]
