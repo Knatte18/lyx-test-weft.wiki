@@ -6,6 +6,6 @@
 [T1]
 
 ## **#001:** S3 demo task [A]
-[s3-demo]
+[s3-demo] [active]
 
 sandbox suite test
