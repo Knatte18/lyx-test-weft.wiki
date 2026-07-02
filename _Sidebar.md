@@ -1,2 +1,1 @@
 - Test task from S3 [A]
-- S3 demo task [A]
